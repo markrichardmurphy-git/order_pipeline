@@ -1,0 +1,13 @@
+# python
+__pycache__/
+*.pyc
+
+# local databases
+*.db
+
+# virtual environments
+venv/
+.venv/
+
+# mac
+.DS_Store

@@ -1,0 +1,40 @@
+Data Engineer position take-home assignment
+Your task is to ingest this CSV using Python, handle and document data issues, and load the cleaned data into a SQL table. This exercise is designed to evaluate how you reason about data ingestion, data quality, schema design, and tradeoffs, like challenges encountered in production data pipelines.
+There is no single right answer. We care more about:
+•	How you think about data and supportability.
+•	How you communicate tradeoffs.
+•	How you structure a reliable ingestion pipeline.
+Requirements
+1.	Technology Constraints
+a.	Language: Python
+b.	Storage: Load data into a SQL table
+c.	Libraries: Open choice (e.g., pandas, csv, sqlalchemy, psycopg2, sqlite3, etc.)
+d.	Database: Open choice (SQL Server, PostgreSQL, SQLite, MySQL, etc.)
+The solution must be runnable locally with clear setup instructions.
+2.	Input Data
+a.	You will be given a CSV file with real-world data quality issues.
+b.	You should assume the CSV is not trustworthy and must be validated before ingestion.
+3.	Data Ingestion
+a.	Create a SQL table with an appropriate schema.
+i.	You may:
+1.	Create staging and final tables
+2.	Store rejected/bad records separately
+3.	Add metadata columns such as ingested at, source file, etc.
+b.	Read the CSV from disk.
+c.	Identify and handle data quality issues.
+i.	You should detect, handle, and/or document how you approach the various issues encountered.
+ii.	Be explicit about which approach you chose and why.
+d.	Load the cleaned data into the SQL table.
+4.	README 
+a.	Setup instructions
+b.	How to run the pipeline
+c.	Known limitations and/or next steps
+Time Expectations
+You should spend ~2–4 hours on this exercise. We value clarity and thoughtfulness more than perfection or over engineering.
+Submission Instructions
+•	Submit a GitHub repository containing:
+o	Python source and test code
+o	SQL script to create the table(s)
+o	README.md
+o	Any supporting files
+
